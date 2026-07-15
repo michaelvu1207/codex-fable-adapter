@@ -1,0 +1,18 @@
+{
+  "name": "codex-fable-adapter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local OpenAI Responses adapter that lets Codex use Claude Fable through Claude Code.",
+  "license": "MIT",
+  "repository": "github:michaelvu1207/codex-fable-adapter",
+  "scripts": {
+    "build-catalog": "node scripts/build-combined-catalog.mjs",
+    "install-service": "node scripts/install-launch-agent.mjs",
+    "start": "node server.mjs",
+    "test": "node --test",
+    "uninstall-service": "node scripts/uninstall-launch-agent.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

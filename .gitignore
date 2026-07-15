@@ -1,0 +1,6 @@
+combined-models.json
+fable-models.json
+*.building-*
+*.log
+.DS_Store
+node_modules/
